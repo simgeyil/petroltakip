@@ -1,0 +1,32 @@
+# Python virtualenv and caches
+.venv/
+__pycache__/
+.yfinance_cache/
+*.pyc
+*.pyo
+*.pyd
+*.pyw
+*.pyz
+
+# Logs
+*.log
+
+# Local/data artifacts
+*.csv
+*.txt
+epdk_analysis_state.json
+
+# IDE/editor
+.idea/
+.vscode/
+
+# Android/Gradle build outputs
+.gradle/
+build/
+app/build/
+local.properties
+
+# Node/Expo artifacts
+node_modules/
+expo-mobile/node_modules/
+expo-mobile-clean/node_modules/

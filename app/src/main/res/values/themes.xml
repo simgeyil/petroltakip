@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.PetrolTakip" parent="Theme.MaterialComponents.DayNight.DarkActionBar">
+        <item name="colorPrimary">#E67E22</item>
+        <item name="colorPrimaryVariant">#D35400</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+        <item name="colorSecondary">#2980B9</item>
+        <item name="android:windowBackground">#0F1117</item>
+    </style>
+</resources>
